@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.24)  20 NOV 2026 17:01
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.24)  20 NOV 2026 17:09
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -452,11 +452,11 @@ Underfull \hbox (badness 1502) in paragraph at lines 141--141
 [1
 
 {C:/Users/jocariol/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/jocariol/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}] [2] [3] [4]
-Underfull \hbox (badness 1540) in paragraph at lines 268--268
+Underfull \hbox (badness 1540) in paragraph at lines 269--269
 []|\T1/lmr/m/n/10.95 (+20) Balasubramanyam Pat-tath, Geneva Grad-u-ate In-sti-tute and Global 
  []
 
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 284.
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 285.
 (C:\Users\jocariol\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) [5{C:/Users/jocariol/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}] [6] 
@@ -472,13 +472,13 @@ Package rerunfilecheck Info: File `cv_cariolle.out' has not changed.
 Here is how much of TeX's memory you used:
  12995 strings out of 467691
  210363 string characters out of 5413535
- 687587 words of memory out of 5000000
+ 684587 words of memory out of 5000000
  41722 multiletter control sequences out of 15000+600000
  683924 words of font info for 138 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 69i,11n,79p,1286b,494s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 69i,11n,79p,1254b,586s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/jocariol/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/jocariol/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/jocariol/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/jocariol/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/jocariol/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri12.pfb>
-Output written on cv_cariolle.pdf (6 pages, 175731 bytes).
+Output written on cv_cariolle.pdf (6 pages, 175765 bytes).
 PDF statistics:
  141 PDF objects out of 1000 (max. 8388607)
  23 named destinations out of 1000 (max. 500000)
